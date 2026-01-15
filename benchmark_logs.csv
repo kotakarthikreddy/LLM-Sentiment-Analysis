@@ -1,0 +1,51 @@
+Model,Text,True,Pred,Latency_ms,Success
+Llama-3.3-70B,The new dashboard is incredibly fast and intuitive...,Positive,Positive,2038.163185119629,1
+Llama-3.3-70B,Your customer support was fantastic! Maria was so ...,Positive,Positive,250.990629196167,1
+Llama-3.3-70B,I absolutely love this product. It has saved me so...,Positive,Positive,333.30464363098145,1
+Llama-3.3-70B,"While the initial setup took a moment, the perform...",Positive,Positive,398.21839332580566,1
+Llama-3.3-70B,Five stars! Would recommend to anyone....,Positive,Positive,314.4824504852295,1
+Llama-3.3-70B,The app crashed three times today while I was tryi...,Negative,Negative,340.6262397766113,1
+Llama-3.3-70B,I was charged twice for my subscription this month...,Negative,Negative,458.26077461242676,1
+Llama-3.3-70B,The latest update removed a feature I used every d...,Negative,Negative,2237.731695175171,1
+Llama-3.3-70B,The user interface is confusing and looks very out...,Negative,Negative,329.4055461883545,1
+Llama-3.3-70B,I've been on hold for 45 minutes trying to reach s...,Negative,Negative,4522.270679473877,1
+Llama-3.3-70B,"Wow, the price went up again with no new features....",Negative,Negative,297.09720611572266,1
+Llama-3.3-70B,How do I change my payment information?...,Neutral,Neutral,413.7537479400635,1
+Llama-3.3-70B,I need a copy of my invoice for last month....,Neutral,Neutral,412.137508392334,1
+Llama-3.3-70B,Could you add a feature for exporting data to PDF?...,Neutral,Neutral,505.4209232330322,1
+Llama-3.3-70B,I need to reset my password but the link has expir...,Neutral,Negative,281.6343307495117,0
+Llama-3.3-70B,What are the system requirements for running the s...,Neutral,Neutral,352.1997928619385,1
+Llama-3.3-70B,The trial period for my account ends in three days...,Neutral,Neutral,616.4286136627197,1
+Llama-3.3-70B,"The response time is incredibly slow, making the t...",Negative,Negative,311.73038482666016,1
+Llama-3.3-70B,"Thank you for the quick turnaround on my ticket, t...",Positive,Positive,820.1978206634521,1
+Llama-3.3-70B,The documentation is clear and easy to follow....,Positive,Positive,256.2410831451416,1
+Llama-3.3-70B,The button to confirm the purchase is not working ...,Negative,Negative,884.5410346984863,1
+Llama-3.3-70B,I am trying to find out your business hours....,Neutral,Neutral,303.88903617858887,1
+Llama-3.3-70B,"The product does what it says, but the design coul...",Negative,Neutral,430.0553798675537,0
+Llama-3.3-70B,Where is the 'Settings' menu located?...,Neutral,Neutral,928.0238151550293,1
+Llama-3.3-70B,This is by far the best tool I have used for proje...,Positive,Positive,416.43667221069336,1
+Gemma-2-27B,The new dashboard is incredibly fast and intuitive...,Positive,Positive,692.5933361053467,1
+Gemma-2-27B,Your customer support was fantastic! Maria was so ...,Positive,Positive,1426.1274337768555,1
+Gemma-2-27B,I absolutely love this product. It has saved me so...,Positive,:,292.69862174987793,0
+Gemma-2-27B,"While the initial setup took a moment, the perform...",Positive,:,649.1613388061523,0
+Gemma-2-27B,Five stars! Would recommend to anyone....,Positive,Positive,809.0741634368896,1
+Gemma-2-27B,The app crashed three times today while I was tryi...,Negative,:,1235.24808883667,0
+Gemma-2-27B,I was charged twice for my subscription this month...,Negative,:,689.164400100708,0
+Gemma-2-27B,The latest update removed a feature I used every d...,Negative,:,1088.383674621582,0
+Gemma-2-27B,The user interface is confusing and looks very out...,Negative,:,280.15828132629395,0
+Gemma-2-27B,I've been on hold for 45 minutes trying to reach s...,Negative,:,1035.4664325714111,0
+Gemma-2-27B,"Wow, the price went up again with no new features....",Negative,:,303.2658100128174,0
+Gemma-2-27B,How do I change my payment information?...,Neutral,Neutral,258.38780403137207,1
+Gemma-2-27B,I need a copy of my invoice for last month....,Neutral,:neutral,363.48533630371094,0
+Gemma-2-27B,Could you add a feature for exporting data to PDF?...,Neutral,Neutral,280.95245361328125,1
+Gemma-2-27B,I need to reset my password but the link has expir...,Neutral,:,712.465763092041,0
+Gemma-2-27B,What are the system requirements for running the s...,Neutral,:,1056.7610263824463,0
+Gemma-2-27B,The trial period for my account ends in three days...,Neutral,:,320.3015327453613,0
+Gemma-2-27B,"The response time is incredibly slow, making the t...",Negative,:,413.67578506469727,0
+Gemma-2-27B,"Thank you for the quick turnaround on my ticket, t...",Positive,Positive,614.5496368408203,1
+Gemma-2-27B,The documentation is clear and easy to follow....,Positive,Positive,313.43793869018555,1
+Gemma-2-27B,The button to confirm the purchase is not working ...,Negative,Negative,233.93702507019043,1
+Gemma-2-27B,I am trying to find out your business hours....,Neutral,Neutral,1720.651626586914,1
+Gemma-2-27B,"The product does what it says, but the design coul...",Negative,:,309.01050567626953,0
+Gemma-2-27B,Where is the 'Settings' menu located?...,Neutral,Neutral,3894.5488929748535,1
+Gemma-2-27B,This is by far the best tool I have used for proje...,Positive,Positive,1027.5983810424805,1

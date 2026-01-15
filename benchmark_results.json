@@ -1,0 +1,48 @@
+{
+    "Llama-3.3-70B": {
+        "Accuracy": "92.0%",
+        "Avg Latency (ms)": 738.13,
+        "Total Tokens": 1155,
+        "Total Cost ($)": 0.000818,
+        "Confusion Matrix": {
+            "Positive": {
+                "Positive": 8,
+                "Negative": 0,
+                "Neutral": 0
+            },
+            "Negative": {
+                "Positive": 0,
+                "Negative": 8,
+                "Neutral": 1
+            },
+            "Neutral": {
+                "Positive": 0,
+                "Negative": 1,
+                "Neutral": 7
+            }
+        }
+    },
+    "Gemma-2-27B": {
+        "Accuracy": "44.0%",
+        "Avg Latency (ms)": 800.84,
+        "Total Tokens": 1105,
+        "Total Cost ($)": 0.000298,
+        "Confusion Matrix": {
+            "Positive": {
+                "Positive": 6,
+                "Negative": 0,
+                "Neutral": 0
+            },
+            "Negative": {
+                "Positive": 0,
+                "Negative": 1,
+                "Neutral": 0
+            },
+            "Neutral": {
+                "Positive": 0,
+                "Negative": 0,
+                "Neutral": 4
+            }
+        }
+    }
+}
